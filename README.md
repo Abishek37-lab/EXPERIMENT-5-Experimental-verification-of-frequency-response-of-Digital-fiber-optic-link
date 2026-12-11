@@ -41,7 +41,7 @@ Fiber optic links can be used for transmission of digital as well as analog sign
 8. Vary the frequency between 10 Hz to 1 MHz and observe the output voltage for a constant input voltage of 5V.  
 9. Calculate the bandwidth by determining the gain in decibels (dB).  
 
----
+--- 
 
 ## BLOCK DIAGRAM
 
