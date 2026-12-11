@@ -1,4 +1,4 @@
-
+[
 Exp 5 Experimental verification of frequency response of Digital fiber optic link
 # Digital Fiber Optic Link Analysis (600nm)
 
@@ -64,3 +64,4 @@ Fiber optic links can be used for transmission of digital as well as analog sign
 ## RESULT
 
 The maximum bit rate of the digital link was determined experimentally.
+](https://github.com/Amrinshifa/EXPERIMENT-5-Experimental-verification-of-frequency-response-of-Digital-fiber-optic-link/blob/main/README.md)
